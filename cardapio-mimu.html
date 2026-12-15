@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardápio — MIMU Doces</title>
+<meta name="description" content="Cardápio MIMU Doces: cookies e brigadeiros feitos à mão, com preços e detalhes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="cardapio-mimu.css">
+</head>
+<body>
+
+<header class="hero">
+  <i class="dot" style="--x:-4%;--y:-6%;--s:150px"></i>
+  <i class="dot" style="--x:88%;--y:-8%;--s:120px"></i>
+  <i class="dot" style="--x:94%;--y:46%;--s:90px"></i>
+  <i class="dot" style="--x:-3%;--y:62%;--s:100px"></i>
+  <span class="spark" style="--x:14%;--y:20%">✦</span>
+  <span class="spark" style="--x:80%;--y:24%;animation-delay:.8s">✦</span>
+  <span class="spark" style="--x:70%;--y:78%;animation-delay:1.6s">♡</span>
+
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <img class="seal" src="assets/logo-gato-ref.png" alt="MIMU Doces: gato preto fofo, selo rosa escalopado" width="260" height="260">
+      <p class="script">feito à mão · fornada do dia</p>
+      <h1><span>Cardápio</span></h1>
+      <nav class="jump" aria-label="Seções">
+        <a href="#cookies">Cookies</a>
+        <a href="#brigadeiros">Brigadeiros</a>
+      </nav>
+    </div>
+
+    <div class="hero-cookie" aria-hidden="true">
+      <svg class="ring" viewBox="0 0 400 400">
+        <defs><path id="ringPath" d="M200,200 m-165,0 a165,165 0 1,1 330,0 a165,165 0 1,1 -330,0"/></defs>
+        <text><textPath href="#ringPath" startOffset="0" textLength="1030" lengthAdjust="spacing">cookies macios por dentro ✦ crocantes por fora ✦ feitos com amor ✦</textPath></text>
+      </svg>
+      <img src="assets/crop/cookie-branco.png" alt="">
+      <span class="price-bubble">a partir de<br><b id="minPrice">R$ 12</b></span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="cookies" class="band band-pink" aria-labelledby="h-cookies">
+    <div class="wrap">
+      <h2 id="h-cookies" class="sticker">Cookies <small>macios & crocantes</small></h2>
+      <ul class="list" data-cat="cookie"></ul>
+    </div>
+  </section>
+
+  <section id="brigadeiros" class="band band-check" aria-labelledby="h-brig">
+    <div class="wrap">
+      <h2 id="h-brig" class="sticker alt">Brigadeiros <small>enrolados um a um</small></h2>
+      <ul class="list" data-cat="brigadeiro"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <img class="peek" src="assets/crop/gato.png" alt="" aria-hidden="true">
+  <div class="foot-card">
+    <p class="script big">feito com amor</p>
+    <p class="note">Encomendas com 48h de antecedência · pedido mínimo de 6 unidades por sabor nos brigadeiros.<br>Consulte alergênicos antes de comprar. *Valores de exemplo.</p>
+    <a class="wa" id="wa" href="#" rel="noopener">Encomendar no WhatsApp</a>
+    <p class="tiny">© 2026 MIMU Doces</p>
+  </div>
+</footer>
+
+<script src="menu-data.js"></script>
+<script src="cardapio-mimu.js"></script>
+</body>
+</html>

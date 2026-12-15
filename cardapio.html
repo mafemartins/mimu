@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardápio — MIMU Doces</title>
+<meta name="description" content="Cardápio MIMU: cookies artesanais e brigadeiros gourmet, com preços e detalhes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cardapio.css">
+</head>
+<body class="menu-page">
+<header class="header">
+  <a href="index.html" class="logo" aria-label="MIMU Doces — página inicial">
+    <img class="logo-mark" src="assets/logo-gato-transparente.png" alt="" width="48" height="48" style="width:48px;height:48px;margin-block:-4px;object-fit:contain">
+    <span class="logo-text">MIMU</span>
+  </a>
+  <a class="btn btn-sm" href="index.html#cardapio">Fazer pedido</a>
+</header>
+
+<main class="menu-main">
+  <section class="menu-hero">
+    <p class="eyebrow">Cardápio</p>
+    <h1>Feito com <em>mimo</em>,<br>servido com carinho.</h1>
+    <p class="lead">Cookies e brigadeiros preparados sob encomenda, com ingredientes de verdade.</p>
+  </section>
+
+  <nav class="jump" aria-label="Ir para seção">
+    <a href="#cookies" class="on">Cookies</a>
+    <a href="#pudins">Pudins</a>
+    <a href="#brownies">Brownies</a>
+  </nav>
+
+  <section id="cookies" class="cat" aria-labelledby="h-cookies">
+    <header class="cat-head"><h2 id="h-cookies">Cookies</h2><span class="count"></span></header>
+    <ul class="list" data-cat="cookie"></ul>
+  </section>
+  <section id="brigadeiros" class="cat" aria-labelledby="h-brig">
+    <header class="cat-head"><h2 id="h-brig">Brigadeiros</h2><span class="count"></span></header>
+    <ul class="list" data-cat="brigadeiro"></ul>
+  </section>
+
+  <p class="note">* Valores de exemplo. Pedido mínimo de 6 unidades por sabor nos brigadeiros. Consulte alergênicos antes de comprar. Encomendas com 48h de antecedência.</p>
+</main>
+
+<footer class="footer">
+  <div class="foot-inner">
+    <div><a href="index.html" class="logo"><span class="logo-text">MIMU</span></a><p>Doces artesanais feitos com mimo.</p></div>
+    <div><h4>Encomendas</h4><p><a href="#" id="wa" rel="noopener">Chamar no WhatsApp</a></p><p><a href="index.html#cardapio">Pedir pelo site</a></p></div>
+  </div>
+  <p class="credits">© 2026 MIMU Doces · Fotos: Unsplash · feito com 💗</p>
+</footer>
+
+<script src="menu-data.js"></script>
+<script src="cardapio.js"></script>
+</body>
+</html>
